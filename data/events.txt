@@ -1,0 +1,2 @@
+1,Tech Conference 2025,2025-05-15,Lucknow,Annual technology summit featuring updated Java features.
+2,Local Meetup,2025-06-01,City Hall,Community gathering for developers.
